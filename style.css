@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(30, 54%, 90%);
+}
+.container {
+  width: 550px;
+  background-color: white;
+  margin: 50px auto;
+  padding-bottom: 20px;
+  border-radius: 15px;
+
+  padding-left: 30px;
+  padding-right: 20px;
+}
+.image {
+  width: 480px;
+}
+img {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+h1 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+h2 {
+  font-size: 18px;
+  color: hsl(14, 45%, 36%);
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+h4 {
+  color: hsla(14, 87%, 12%, 0.982);
+  size: 16;
+  margin-bottom: 10px;
+  padding-left: 10px;
+}
+.preparation {
+  background-color: hsla(31, 53%, 90%, 0.399);
+  width: 100%;
+  padding-left: 5px;
+  padding-top: 10px;
+}
+.prep {
+  padding-left: 27px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  padding-bottom: 12px;
+  padding-top: 3px;
+}
+.prep li {
+  list-style-position: outside;
+  padding-left: 10px;
+}
+table {
+  width: 90%;
+}
+.nutrition {
+  border-bottom: 1px solid;
+  padding-bottom: 7px;
+}
+.figure {
+  color: hsla(14, 89%, 32%, 0.982);
+}
+.in {
+  padding-left: 12px;
+  font-size: 15px;
+  padding-bottom: 10px;
+}
+.in li {
+  margin: 5px 0;
+  list-style-position: outside;
+  padding-left: 10px;
+}
+li::marker {
+  color: hsla(14, 89%, 32%, 0.982);
+}
+@media screen and (max-width: 430px) {
+  .container {
+    width: 90%;
+    margin: 5px auto ;
+  }
+  .image {
+    width: 100%;
+  }
+}
